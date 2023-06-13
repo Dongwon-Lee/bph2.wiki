@@ -5,7 +5,7 @@ The bph2 wiki is the main repository for the documentation of the scripts used i
 Contents:
 
 1. Open Chromatin Data Processing
-    * Open Chromatin Datasets
+    * [Open Chromatin Datasets](https://github.com/Dongwon-Lee/bph2/wiki/Open-Chromatin-Datasets)
     * Raw Data Processing for Kidney ATAC-seq
     * Preprocessing of DNase-seq and ATAC-seq
     * MACS2 Peak Calling 

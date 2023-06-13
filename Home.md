@@ -7,7 +7,7 @@ Contents:
 1. Open Chromatin Data Processing
     * [Open Chromatin Datasets](https://github.com/Dongwon-Lee/bph2/wiki/Open-Chromatin-Datasets)
     * Raw Data Processing for Kidney ATAC-seq
-    * Preprocessing of DNase-seq and ATAC-seq
+    * [Preprocessing of DNase-seq and ATAC-seq](https://github.com/Dongwon-Lee/bph2/wiki/Preprocessing-of-Open-Chromatin-Data)
     * MACS2 Peak Calling 
     * Creating Top 100k Peak Sets Using the Best Two Samples
     * Stratifying CREs Based on Their Tissue Specificity

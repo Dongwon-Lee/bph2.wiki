@@ -1,0 +1,30 @@
+Welcome to the bph2 wiki!
+
+The bph2 wiki is the main repository for the documentation of the scripts used in the blood pressure heritability analysis presented in the manuscript by Lee et al. Here you will find detailed information on various aspects of the analysis. Simply navigate to the appropriate sections to learn more about the scripts.
+
+Contents:
+
+1. Open Chromatin Data Processing
+    * Open Chromatin Datasets
+    * Raw Data Processing for Kidney ATAC-seq
+    * Preprocessing of DNase-seq and ATAC-seq
+    * MACS2 Peak Calling 
+    * Creating Top 100k Peak Sets Using the Best Two Samples
+    * Stratifying CREs Based on Their Tissue Specificity
+    * Stratifying CREs Based on Their Target Genes' Tissue Specificity
+
+1. Gene expression data processing
+
+1. Regulatory variant prediction
+    * Processing Open Chromatin Data for LS-GKM Training
+    * Training LS-GKM Models
+    * Calculating deltaSVM Scores
+    * Identifying Potential Regulatory Variants
+
+1. LD score regression heritability analysis
+    * Processing Open Chromatin Data for LDSC Heritability Analysis
+    * Calculating LD Scores
+    * Defining Disjoint Sets
+    * Estimating Heritability Using Disjoint Annotation Sets and S-LDSC
+  
+Feel free to explore each item on the list and access the corresponding pages for detailed instructions and explanations.

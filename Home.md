@@ -15,8 +15,7 @@ Contents:
 1. Gene expression data processing
 
 1. Regulatory variant prediction
-    * Processing Open Chromatin Data for LS-GKM Training
-    * Training LS-GKM Models
+    * [Training LSGKM Models](https://github.com/Dongwon-Lee/bph2/wiki/Training-LS-GKM-Models)
     * Calculating deltaSVM Scores
     * Identifying Potential Regulatory Variants
 

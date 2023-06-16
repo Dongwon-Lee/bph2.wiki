@@ -8,7 +8,7 @@ Contents:
     * [Open Chromatin Datasets](https://github.com/Dongwon-Lee/bph2/wiki/Open-Chromatin-Datasets)
     * [Raw ATAC-seq Processing for Kidney](https://github.com/Dongwon-Lee/bph2/wiki/Raw-ATAC-seq-Processing)
     * [Peak Calling and QC](https://github.com/Dongwon-Lee/bph2/wiki/Peak-Calling-and-QC)
-    * Creating Top 100k Peak Sets Using the Best Two Samples
+    * [Building Final CRE Sets](https://github.com/Dongwon-Lee/bph2/wiki/Building-Final-CRE-Sets)
     * Stratifying CREs Based on Their Tissue Specificity
     * Stratifying CREs Based on Their Target Genes' Tissue Specificity
 

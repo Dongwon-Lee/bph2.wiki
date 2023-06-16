@@ -43,7 +43,7 @@ Notes:
  * It also generates statistics of bam files using `samtools stats`
  * output is `${bamfile%.bam}.flt.rd.bam`
 
-# Identifying Tn5 insertion positions
+# Identifying cut sites by Tn5
 
 Dependency:
  * samtools

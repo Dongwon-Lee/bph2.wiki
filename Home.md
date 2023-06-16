@@ -16,8 +16,7 @@ Contents:
 
 1. Regulatory variant prediction
     * [Training LSGKM Models](https://github.com/Dongwon-Lee/bph2/wiki/Training-LSGKM-Models)
-    * Calculating deltaSVM Scores
-    * Identifying Potential Regulatory Variants
+    * [Predicting Regulatory Variants](https://github.com/Dongwon-Lee/bph2/wiki/Predicting-Regulatory-Variants)
 
 1. LD score regression heritability analysis
     * Processing Open Chromatin Data for LDSC Heritability Analysis

@@ -20,7 +20,7 @@ Contents:
 
 1. LD score regression heritability analysis
     * Processing Open Chromatin Data for LDSC Heritability Analysis
-    * Calculating LD Scores
+    * [Calculating LD Scores](https://github.com/Dongwon-Lee/bph2/wiki/Calculating-LD-Scores)
     * Defining Disjoint Sets
     * Estimating Heritability Using Disjoint Annotation Sets and S-LDSC
   

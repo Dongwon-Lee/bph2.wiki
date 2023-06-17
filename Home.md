@@ -4,11 +4,12 @@ The bph2 wiki is the main repository for the documentation of the scripts used i
 
 Contents:
 
-1. Open Chromatin Data Processing
+1. Open Chromatin (CRE) Data Processing
     * [Open Chromatin Datasets](https://github.com/Dongwon-Lee/bph2/wiki/Open-Chromatin-Datasets)
     * [Raw ATAC-seq Processing for Kidney](https://github.com/Dongwon-Lee/bph2/wiki/Raw-ATAC-seq-Processing)
     * [Peak Calling and QC](https://github.com/Dongwon-Lee/bph2/wiki/Peak-Calling-and-QC)
     * [Building Final CRE Sets](https://github.com/Dongwon-Lee/bph2/wiki/Building-Final-CRE-Sets)
+    * [Defining CRE Sets for LDSC](https://github.com/Dongwon-Lee/bph2/wiki/Defining-CRE-Sets-for-LDSC)
     * Stratifying CREs Based on Their Tissue Specificity
     * Stratifying CREs Based on Their Target Genes' Tissue Specificity
 
@@ -19,9 +20,8 @@ Contents:
     * [Predicting Regulatory Variants](https://github.com/Dongwon-Lee/bph2/wiki/Predicting-Regulatory-Variants)
 
 1. LD score regression heritability analysis
-    * Processing Open Chromatin Data for LDSC Heritability Analysis
+    * [Defining Disjoint Sets](https://github.com/Dongwon-Lee/bph2/wiki/Defining-Disjoint-Sets)
     * [Calculating LD Scores](https://github.com/Dongwon-Lee/bph2/wiki/Calculating-LD-Scores)
-    * Defining Disjoint Sets
-    * Estimating Heritability Using Disjoint Annotation Sets and S-LDSC
+    * [LDSC Using Disjoint Sets](https://github.com/Dongwon-Lee/bph2/wiki/LDSC-Using-Disjoint-Sets)
   
 Feel free to explore each item on the list and access the corresponding pages for detailed instructions and explanations.

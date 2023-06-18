@@ -78,3 +78,13 @@ for tissue in ad_he_ar ad_he_ki ad_ar_ki he_ar_ki; do
     >bptissues_genes_${tissue}_top10k_50kb.merged.best2_100k_oc_multinter.bed
 done
 ```
+
+## Calculating proportions and making a heatmap
+
+Dependency:
+ * tidyverse R Package
+
+Script:
+```
+Rscript CRE_by_genes_heatmap.R
+```

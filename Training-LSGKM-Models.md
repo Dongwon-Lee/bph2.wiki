@@ -2,7 +2,7 @@
 
 1. select the top 100,000 regions from each sample
    
-   `sh ../scripts/combine_top100k.sh ${srcdir} ${expid}`
+   `sh combine_top100k.sh ${srcdir} ${expid}`
 
    * Note:
        * gkmQC subset files are used to create the top 100,000 regions

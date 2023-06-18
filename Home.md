@@ -10,8 +10,7 @@ Contents:
     * [Peak Calling and QC](https://github.com/Dongwon-Lee/bph2/wiki/Peak-Calling-and-QC)
     * [Building Final CRE Sets](https://github.com/Dongwon-Lee/bph2/wiki/Building-Final-CRE-Sets)
     * [Defining CRE Sets for LDSC](https://github.com/Dongwon-Lee/bph2/wiki/Defining-CRE-Sets-for-LDSC)
-    * Stratifying CREs Based on Their Tissue Specificity
-    * Stratifying CREs Based on Their Target Genes' Tissue Specificity
+    * [Stratifying CREs](https://github.com/Dongwon-Lee/bph2/wiki/Stratifying-CREs)
 
 1. Gene expression data processing
 

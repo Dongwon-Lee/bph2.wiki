@@ -10,13 +10,17 @@ Contents:
     * [Peak Calling and QC](https://github.com/Dongwon-Lee/bph2/wiki/Peak-Calling-and-QC)
     * [Building Final CRE Sets](https://github.com/Dongwon-Lee/bph2/wiki/Building-Final-CRE-Sets)
     * [Defining CRE Sets for LDSC](https://github.com/Dongwon-Lee/bph2/wiki/Defining-CRE-Sets-for-LDSC)
-    * [Stratifying CREs](https://github.com/Dongwon-Lee/bph2/wiki/Stratifying-CREs)
+   
 
 1. Gene expression data processing
 
 1. Regulatory variant prediction
     * [Training LSGKM Models](https://github.com/Dongwon-Lee/bph2/wiki/Training-LSGKM-Models)
     * [Predicting Regulatory Variants](https://github.com/Dongwon-Lee/bph2/wiki/Predicting-Regulatory-Variants)
+
+1. Stratifying CREs
+    * [Stratifying CREs by their tissue specificity](https://github.com/Dongwon-Lee/bph2/wiki/Stratifying-CREs)
+    * [Stratifying Ubiquitous CREs](https://github.com/Dongwon-Lee/bph2/wiki/Stratifying-Ubiq-CREs)
 
 1. LD score regression heritability analysis
     * [Defining Disjoint Sets](https://github.com/Dongwon-Lee/bph2/wiki/Defining-Disjoint-Sets)

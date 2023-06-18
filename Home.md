@@ -19,8 +19,8 @@ Contents:
     * [Predicting Regulatory Variants](https://github.com/Dongwon-Lee/bph2/wiki/Predicting-Regulatory-Variants)
 
 1. Stratifying CREs
-    * [Stratifying CREs by their tissue specificity](https://github.com/Dongwon-Lee/bph2/wiki/Stratifying-CREs)
-    * [Stratifying Ubiquitous CREs](https://github.com/Dongwon-Lee/bph2/wiki/Stratifying-Ubiq-CREs)
+    * [Stratifying CREs by Their Tissue Specificity](https://github.com/Dongwon-Lee/bph2/wiki/Stratifying-CREs)
+    * [Stratifying CREs by Their Ubiquitousness](https://github.com/Dongwon-Lee/bph2/wiki/Stratifying-Ubiq-CREs)
 
 1. LD score regression heritability analysis
     * [Defining Disjoint Sets](https://github.com/Dongwon-Lee/bph2/wiki/Defining-Disjoint-Sets)

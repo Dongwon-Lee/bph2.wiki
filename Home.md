@@ -13,6 +13,7 @@ Contents:
    
 
 1. Gene expression data processing
+    * [Stratifying Gene regions](https://github.com/Dongwon-Lee/bph2/wiki/Stratifying-Genes)
 
 1. Regulatory variant prediction
     * [Training LSGKM Models](https://github.com/Dongwon-Lee/bph2/wiki/Training-LSGKM-Models)
